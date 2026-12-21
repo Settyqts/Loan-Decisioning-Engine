@@ -713,13 +713,13 @@ function App() {
                       </div>
                       <div>
                         <span>Loan / Income</span>
-                        <strong>{Number(decision.loanToIncomeRatio || 0).toFixed(2)}x</strong>
+                        <strong>{Number(decision.loanToMonthlyIncomeRatio || 0).toFixed(2)}x</strong>
                       </div>
                     </div>
 
                     <div className="reason-box">
                       <span>DECISION REASON</span>
-                      <p>{decision.reason}</p>
+                      <p>{decision.decisionReason}</p>
                     </div>
                   </>
                 )}
@@ -1002,3 +1002,4 @@ function App() {
 }
 
 export default App;
+
